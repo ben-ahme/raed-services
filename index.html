@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتب رائد الخدمات | محمد غيلان المشولي - خميس مشيط البلد | خدمات عامة وتخليص معاملات</title>
+    <meta name="description" content="مكتب رائد الخدمات بإدارة محمد غيلان المشولي في المملكة العربية السعودية - خميس مشيط - البلد. تخليص معاملات وخدمات إلكترونية متكاملة (وزارة التجارة، قوى، مقيم، أبشر أعمال، بلدي، الزكاة). خدمة العملاء: +966 55 720 8967">
+    <meta name="keywords" content="مكتب رائد الخدمات, محمد غيلان المشولي, مكتب خدمات خميس مشيط, مكتب خدمات البلد خميس مشيط, تخليص معاملات, تعقيب معاملات, منصة قوى, وزارة التجارة, مقيم, بلدي">
+    
+    <!-- بيانات منظمة لمحركات البحث وخرائط جوجل (JSON-LD LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "مكتب رائد الخدمات",
+      "founder": {
+        "@type": "Person",
+        "name": "محمد غيلان المشولي"
+      },
+      "telephone": "+966557208967",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "البلد",
+        "addressLocality": "خميس مشيط",
+        "addressRegion": "منطقة عسير",
+        "addressCountry": "SA"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "المملكة العربية السعودية"
+      },
+      "description": "مكتب رائد الخدمات بإدارة محمد غيلان المشولي لتخليص المعاملات الحكومية والخدمات الإلكترونية في خميس مشيط - البلد وجميع مناطق المملكة."
+    }
+    </script>
+    
+    <!-- استدعاء خط Cairo من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- استدعاء مكتبة Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- استدعاء مكتبة الأيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- تخصيص إعدادات Tailwind والألوان السعودية -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        saudi: {
+                            green: '#064e3b',
+                            emerald: '#047857',
+                            light: '#ecfdf5',
+                            gold: '#d97706',
+                            goldLight: '#fef3c7',
+                            dark: '#0f172a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-saudi-emerald selection:text-white">
+
+    <!-- شريط علوي للموقع الجغرافي والتواصل السريع -->
+    <div class="bg-saudi-green text-emerald-100 text-xs py-2 border-b border-emerald-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2 font-semibold">
+                <i class="fa-solid fa-location-dot text-amber-400"></i>
+                <span>الموقع: المملكة العربية السعودية - خميس مشيط - البلد</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+966557208967" class="hover:text-amber-300 transition-colors flex items-center gap-1.5 font-bold">
+                    <i class="fa-solid fa-phone text-amber-400"></i>
+                    <span dir="ltr">+966 55 720 8967</span>
+                </a>
+                <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition-colors flex items-center gap-1.5 font-bold">
+                    <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i>
+                    <span>واتساب فوري</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- الشريط العلوي (Navbar) -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- الشعار واسم المكتب -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-saudi-green to-saudi-emerald flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-landmark text-2xl text-amber-300"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-extrabold text-saudi-green tracking-tight">مكتب رائد الخدمات</span>
+                        <span class="block text-xs font-semibold text-saudi-gold">بإدارة: محمد غيلان المشولي | خميس مشيط</span>
+                    </div>
+                </a>
+
+                <!-- روابط التنقل (سطح المكتب) -->
+                <nav class="hidden md:flex items-center gap-8 font-semibold text-slate-700">
+                    <a href="#home" class="hover:text-saudi-emerald transition-colors">الرئيسية</a>
+                    <a href="#services" class="hover:text-saudi-emerald transition-colors">الخدمات الإلكترونية</a>
+                    <a href="#about" class="hover:text-saudi-emerald transition-colors">عن المكتب</a>
+                    <a href="#steps" class="hover:text-saudi-emerald transition-colors">آلية العمل</a>
+                    <a href="#contact" class="hover:text-saudi-emerald transition-colors">خدمة العملاء</a>
+                </nav>
+
+                <!-- أزرار التواصل السريع في الهيدر -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="tel:+966557208967" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-saudi-green font-bold text-sm transition-colors">
+                        <i class="fa-solid fa-phone-volume text-saudi-emerald"></i>
+                        <span dir="ltr">+966 55 720 8967</span>
+                    </a>
+                    <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-sm shadow-md shadow-emerald-900/10 transition-all">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>واتساب مباشر</span>
+                    </a>
+                </div>
+
+                <!-- زر القائمة للجوال -->
+                <button id="mobile-menu-btn" type="button" aria-label="فتح القائمة" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- القائمة المنسدلة للجوال -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-3 shadow-lg">
+            <a href="#home" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-saudi-light hover:text-saudi-green">الرئيسية</a>
+            <a href="#services" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-saudi-light hover:text-saudi-green">الخدمات الإلكترونية</a>
+            <a href="#about" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-saudi-light hover:text-saudi-green">عن المكتب</a>
+            <a href="#steps" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-saudi-light hover:text-saudi-green">آلية العمل</a>
+            <a href="#contact" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-saudi-light hover:text-saudi-green">خدمة العملاء</a>
+            <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+                <a href="tel:+966557208967" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-slate-100 text-saudi-green font-bold">
+                    <i class="fa-solid fa-phone"></i>
+                    <span dir="ltr">+966 55 720 8967</span>
+                </a>
+                <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-[#25D366] text-white font-bold">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>تواصل عبر واتساب مباشرة</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم الواجهة الرئيسية (Hero Section) -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-bl from-saudi-green via-[#053e2f] to-slate-900 text-white py-20 lg:py-28">
+        <!-- زخرفة هندسية خفيفة -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#fbbf24 1px, transparent 1px); background-size: 32px 32px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- النص التعريفي -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/15 text-amber-300 text-sm font-bold backdrop-blur-sm">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>المملكة العربية السعودية - خميس مشيط - البلد</span>
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+                        مكتب <span class="text-amber-400">رائد الخدمات</span>
+                        <span class="block text-2xl sm:text-3xl font-bold text-emerald-100 mt-3">
+                            بإدارة الأستاذ / محمد غيلان المشولي
+                        </span>
+                    </h1>
+                    
+                    <p class="text-lg sm:text-xl text-slate-200 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        مقركم الموثوق في <strong class="text-amber-300">خميس مشيط - البلد</strong> لتخليص المعاملات الحكومية والتجارية وإدارة المنصات الإلكترونية السعودية (قوى، مقيم، أبشر، بلدي، وزارة التجارة، الزكاة) بأعلى درجات الدقة والسرعة.
+                    </p>
+                    
+                    <!-- أزرار الدعوة لاتخاذ إجراء -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%AE%D9%84%D9%8A%D8%B5%20%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A9%20%D8%B9%D8%A8%D8%B1%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-lg shadow-xl shadow-emerald-950/30 transition-all transform hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>واتساب خدمة العملاء مباشرة</span>
+                        </a>
+                        <a href="tel:+966557208967" class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-lg shadow-xl transition-all">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span>اتصال مباشر</span>
+                        </a>
+                    </div>
+
+                    <!-- إحصائيات سريعة -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-amber-400">+15</div>
+                            <div class="text-xs sm:text-sm text-emerald-100">منصة حكومية نخدمها</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-amber-400">100%</div>
+                            <div class="text-xs sm:text-sm text-emerald-100">سرية وأمان البيانات</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-amber-400">خميس مشيط</div>
+                            <div class="text-xs sm:text-sm text-emerald-100">البلد - وجميع المناطق</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة تواصل سريعة بارزة في الواجهة -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-100 relative">
+                        <div class="absolute -top-4 right-6 bg-saudi-emerald text-white text-xs font-bold px-4 py-1.5 rounded-full shadow-md">
+                            الخط المباشر لخدمة العملاء
+                        </div>
+                        
+                        <div class="text-center space-y-4 pt-2">
+                            <div class="w-16 h-16 mx-auto rounded-2xl bg-saudi-light text-saudi-green flex items-center justify-center text-3xl">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <h2 class="text-2xl font-extrabold text-saudi-green">تواصل معنا لإنجاز معاملتك</h2>
+                            <p class="text-slate-600 text-sm">
+                                المقر: <strong>المملكة العربية السعودية - خميس مشيط - البلد</strong><br>
+                                اضغط للانتقال مباشرة إلى الواتساب أو الاتصال الهاتفي.
+                            </p>
+                            
+                            <!-- عرض الرقم بشكل بارز -->
+                            <div class="bg-slate-50 border-2 border-dashed border-saudi-emerald/30 rounded-2xl p-4 my-4">
+                                <span class="block text-xs text-slate-500 font-semibold mb-1">رقم خدمة العملاء الموحد (اتصال / واتساب)</span>
+                                <a href="tel:+966557208967" dir="ltr" class="block text-2xl sm:text-3xl font-black text-saudi-green hover:text-saudi-emerald transition-colors tracking-wide">
+                                    +966 55 720 8967
+                                </a>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-3">
+                                <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold shadow-md transition-all">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                    <span>واتساب مباشر</span>
+                                </a>
+                                <a href="tel:+966557208967" class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-saudi-green hover:bg-saudi-emerald text-white font-bold shadow-md transition-all">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>اتصال مباشر</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات الإلكترونية وتخليص المعاملات -->
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- عنوان القسم -->
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-saudi-light text-saudi-emerald font-bold text-sm">
+                    خدمات شاملة ومتكاملة
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-saudi-green">
+                    الخدمات الإلكترونية وتخليص المعاملات
+                </h2>
+                <p class="text-slate-600 text-lg">
+                    ننجز كافة معاملاتكم عبر المنصات الحكومية السعودية المعتمدة بكل احترافية وسرعة. اضغط على أي خدمة للتواصل الفوري عبر الواتساب أو لتعبئة طلبك.
+                </p>
+            </div>
+
+            <!-- شريط البحث والتصفية السريعة -->
+            <div class="max-w-4xl mx-auto mb-10 space-y-4">
+                <div class="relative">
+                    <input type="text" id="service-search" placeholder="ابحث عن خدمة (مثلاً: سجل تجاري، نقل كفالة، رخصة بلدية، زكاة...)" 
+                           class="w-full py-4 pr-12 pl-4 rounded-2xl bg-white border border-slate-200 shadow-sm focus:outline-none focus:ring-2 focus:ring-saudi-emerald focus:border-transparent text-slate-700 font-medium">
+                    <i class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 text-lg"></i>
+                </div>
+
+                <!-- أزرار الفلاتر -->
+                <div class="flex flex-wrap items-center justify-center gap-2" id="filter-buttons">
+                    <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-sm font-bold bg-saudi-green text-white shadow-sm transition-all">جميع الخدمات</button>
+                    <button type="button" data-filter="commerce" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 hover:bg-saudi-light border border-slate-200 transition-all">وزارة التجارة</button>
+                    <button type="button" data-filter="hr" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 hover:bg-saudi-light border border-slate-200 transition-all">قوى والموارد البشرية</button>
+                    <button type="button" data-filter="passports" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 hover:bg-saudi-light border border-slate-200 transition-all">مقيم وأبشر أعمال</button>
+                    <button type="button" data-filter="balady" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 hover:bg-saudi-light border border-slate-200 transition-all">منصة بلدي</button>
+                    <button type="button" data-filter="finance" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 hover:bg-saudi-light border border-slate-200 transition-all">الزكاة والتأمينات ومدد</button>
+                </div>
+            </div>
+
+            <!-- شبكة بطاقات الخدمات -->
+            <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- 1. خدمات وزارة التجارة -->
+                <div class="service-card bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl border border-slate-100 transition-all flex flex-col justify-between group" data-category="commerce">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-saudi-emerald flex items-center justify-center text-2xl group-hover:bg-saudi-emerald group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-600">المركز السعودي للأعمال</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-saudi-green mb-3">خدمات وزارة التجارة</h3>
+                        <ul class="space-y-2.5 text-slate-600 text-sm mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>إصدار وتجديد السجلات التجارية للمؤسسات والشركات</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>حجز الأسماء التجارية وتعديل الأنشطة</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>تأسيس وتعديل عقود تأسيس الشركات</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>نقل ملكية السجل التجاري أو شطبه نهائياً</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20(%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9)" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>اطلب عبر واتساب مباشرة</span>
+                        </a>
+                        <button type="button" onclick="selectServiceForForm('خدمات وزارة التجارة (سجلات تجارية / عقود)')" class="w-full py-2 px-3 rounded-xl bg-slate-100 hover:bg-saudi-light text-saudi-green font-semibold text-xs transition-colors">
+                            أو اكتب تفاصيل الخدمة في النموذج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. خدمات منصة قوى والموارد البشرية -->
+                <div class="service-card bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl border border-slate-100 transition-all flex flex-col justify-between group" data-category="hr">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-amber-50 text-saudi-gold flex items-center justify-center text-2xl group-hover:bg-saudi-gold group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-users-gear"></i>
+                            </div>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-600">منصة قوى</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-saudi-green mb-3">خدمات قوى والموارد البشرية</h3>
+                        <ul class="space-y-2.5 text-slate-600 text-sm mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>فتح وتحديث ملفات المنشآت في وزارة الموارد البشرية</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>إصدار وتجديد رخص العمل وتأشيرات الاستقدام</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>خدمات نقل الكفالة ونقل خدمات العمالة</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>توثيق عقود العمل وتعديل المهن وإصدار شهادات السعودة</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20(%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%82%D9%88%D9%89%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF%20%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9)" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>اطلب عبر واتساب مباشرة</span>
+                        </a>
+                        <button type="button" onclick="selectServiceForForm('خدمات منصة قوى والموارد البشرية')" class="w-full py-2 px-3 rounded-xl bg-slate-100 hover:bg-saudi-light text-saudi-green font-semibold text-xs transition-colors">
+                            أو اكتب تفاصيل الخدمة في النموذج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3. خدمات منصة مقيم وأبشر أعمال -->
+                <div class="service-card bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl border border-slate-100 transition-all flex flex-col justify-between group" data-category="passports">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-saudi-emerald flex items-center justify-center text-2xl group-hover:bg-saudi-emerald group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-passport"></i>
+                            </div>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-600">الجوازات</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-saudi-green mb-3">خدمات مقيم وأبشر أعمال</h3>
+                        <ul class="space-y-2.5 text-slate-600 text-sm mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>إصدار وتجديد الإقامات للمقيمين والتابعين</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>إصدار تأشيرات الخروج والعودة والخروج النهائي</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>تمديد تأشيرات الزيارة العائلية والتجارية</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>نقل المعلومات وتحديث بيانات الجوازات</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20(%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D9%82%D9%8A%D9%85%20%D9%88%D8%A3%D8%A8%D8%B4%D8%B1%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84)" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>اطلب عبر واتساب مباشرة</span>
+                        </a>
+                        <button type="button" onclick="selectServiceForForm('خدمات مقيم وأبشر أعمال (إقامات / تأشيرات)')" class="w-full py-2 px-3 rounded-xl bg-slate-100 hover:bg-saudi-light text-saudi-green font-semibold text-xs transition-colors">
+                            أو اكتب تفاصيل الخدمة في النموذج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4. خدمات منصة بلدي -->
+                <div class="service-card bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl border border-slate-100 transition-all flex flex-col justify-between group" data-category="balady">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-amber-50 text-saudi-gold flex items-center justify-center text-2xl group-hover:bg-saudi-gold group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-store"></i>
+                            </div>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-600">الشؤون البلدية</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-saudi-green mb-3">خدمات منصة بلدي</h3>
+                        <ul class="space-y-2.5 text-slate-600 text-sm mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>إصدار وتجديد الرخص التجارية والمهنية الفورية</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>إصدار شهادات الامتثال للمباني والمحلات</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>نقل ملكية الرخص البلدية وتعديل المساحة والنشاط</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>إصدار الشهادات الصحية للعاملين وإلغاء الرخص</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20(%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D9%86%D8%B5%D8%A9%20%D8%A8%D9%84%D8%AF%D9%8A)" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>اطلب عبر واتساب مباشرة</span>
+                        </a>
+                        <button type="button" onclick="selectServiceForForm('خدمات منصة بلدي (رخص بلدية / امتثال)')" class="w-full py-2 px-3 rounded-xl bg-slate-100 hover:bg-saudi-light text-saudi-green font-semibold text-xs transition-colors">
+                            أو اكتب تفاصيل الخدمة في النموذج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 5. الزكاة والتأمينات ومدد -->
+                <div class="service-card bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl border border-slate-100 transition-all flex flex-col justify-between group" data-category="finance">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-saudi-emerald flex items-center justify-center text-2xl group-hover:bg-saudi-emerald group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-file-invoice-dollar"></i>
+                            </div>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-600">الالتزام والامتثال</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-saudi-green mb-3">الزكاة والتأمينات ومدد</h3>
+                        <ul class="space-y-2.5 text-slate-600 text-sm mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>التسجيل في هيئة الزكاة والضريبة وتقديم الإقرارات</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>تسجيل واستبعاد المشتركين في التأمينات الاجتماعية</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>إدارة منصة مدد لحماية الأجور ورفع مسيرات الرواتب</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-emerald mt-1"></i><span>تفعيل وتجديد اشتراكات الغرفة التجارية والتصديق</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20(%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA%20%D9%88%D9%85%D8%AF%D8%AF)" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>اطلب عبر واتساب مباشرة</span>
+                        </a>
+                        <button type="button" onclick="selectServiceForForm('الزكاة والضريبة / التأمينات / مدد')" class="w-full py-2 px-3 rounded-xl bg-slate-100 hover:bg-saudi-light text-saudi-green font-semibold text-xs transition-colors">
+                            أو اكتب تفاصيل الخدمة في النموذج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 6. التعقيب العام وتخليص المعاملات -->
+                <div class="service-card bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl border border-slate-100 transition-all flex flex-col justify-between group" data-category="commerce hr passports balady finance">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-amber-50 text-saudi-gold flex items-center justify-center text-2xl group-hover:bg-saudi-gold group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-folder-open"></i>
+                            </div>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-800">خدمة شاملة</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-saudi-green mb-3">التعقيب العام وتخليص المعاملات</h3>
+                        <ul class="space-y-2.5 text-slate-600 text-sm mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>متابعة وتخليص كافة المعاملات في الدوائر الحكومية</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>خدمات منصة ناجز (الوكالات، الصحيفة الجنائية، التنفيذ)</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>خدمات الدفاع المدني (منصة سلامة) والعنوان الوطني</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-saudi-gold mt-1"></i><span>تقديم الاستشارات الإدارية لتأسيس وتشغيل المشاريع</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20(%D8%A7%D9%84%D8%AA%D8%B9%D9%82%D9%8A%D8%A8%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%88%D8%AA%D8%AE%D9%84%D9%8A%D8%B5%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA)" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>تواصل عبر واتساب مباشرة</span>
+                        </a>
+                        <button type="button" onclick="selectServiceForForm('التعقيب العام وتخليص المعاملات')" class="w-full py-2 px-3 rounded-xl bg-slate-100 hover:bg-saudi-light text-saudi-green font-semibold text-xs transition-colors">
+                            أو اكتب تفاصيل الخدمة في النموذج
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- رسالة في حال عدم وجود نتائج للبحث -->
+            <div id="no-results" class="hidden text-center py-12">
+                <p class="text-slate-500 text-lg font-semibold mb-4">لم تجد الخدمة التي تبحث عنها في القائمة؟ لا تقلق، ننجز كافة المعاملات!</p>
+                <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%A8%D8%AD%D8%AB%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#25D366] text-white font-bold">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>اسأل خدمة العملاء مباشرة</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- قسم عن المكتب ولماذا تختارنا -->
+    <section id="about" class="py-20 bg-white border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- بطاقة التعريف بالإدارة -->
+                <div class="lg:col-span-5">
+                    <div class="bg-gradient-to-br from-saudi-green to-slate-900 rounded-3xl p-8 text-white shadow-xl relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-32 h-32 bg-amber-400/10 rounded-full -translate-x-10 -translate-y-10"></div>
+                        
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-2xl bg-amber-400/20 border border-amber-400/40 flex items-center justify-center text-amber-300 text-3xl">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">الإدارة العامة</span>
+                                <h3 class="text-2xl font-black mt-0.5">محمد غيلان المشولي</h3>
+                                <p class="text-sm text-emerald-100">مؤسس ومدير مكتب رائد الخدمات</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-slate-200 leading-relaxed mb-6 text-sm sm:text-base">
+                            "نسعى في <strong class="text-white">مكتب رائد الخدمات</strong> انطلاقاً من مقرنا في <strong class="text-amber-300">خميس مشيط - البلد</strong> إلى مواكبة التحول الرقمي في المملكة العربية السعودية، من خلال توفير حلول متكاملة لتخليص المعاملات الحكومية والتجارية للأفراد وأصحاب المنشآت، بما يوفر عليهم الوقت والجهد ويضمن التزامهم التام بالأنظمة."
+                        </p>
+
+                        <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-sm">
+                            <span class="text-emerald-200 flex items-center gap-2">
+                                <i class="fa-solid fa-location-dot text-amber-400"></i>
+                                المملكة العربية السعودية - خميس مشيط - البلد
+                            </span>
+                            <span class="font-bold text-amber-300">خدمة عن بُعد ومباشرة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مميزات المكتب -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-saudi-light text-saudi-emerald font-bold text-sm">
+                        لماذا مكتب رائد الخدمات؟
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-saudi-green leading-tight">
+                        خبرة واسعة في الأنظمة السعودية ودقة متناهية في التنفيذ
+                    </h2>
+                    <p class="text-slate-600 text-lg">
+                        نضع رضا العميل وأمان معلوماته في مقدمة أولوياتنا، ونلتزم بأعلى معايير الجودة والشفافية في كل معاملة نستلمها.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <div class="w-12 h-12 rounded-xl bg-saudi-emerald text-white flex items-center justify-center shrink-0 text-xl">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-saudi-green">سرعة الإنجاز</h4>
+                                <p class="text-sm text-slate-600 mt-1">تنفيذ فوري للطلبات الإلكترونية ومتابعة حثيثة للمعاملات حتى صدورها.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <div class="w-12 h-12 rounded-xl bg-saudi-gold text-white flex items-center justify-center shrink-0 text-xl">
+                                <i class="fa-solid fa-lock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-saudi-green">السرية والأمان</h4>
+                                <p class="text-sm text-slate-600 mt-1">حفاظ تام على خصوصية بيانات العملاء والمنشآت وعدم مشاركتها نهائياً.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <div class="w-12 h-12 rounded-xl bg-saudi-green text-white flex items-center justify-center shrink-0 text-xl">
+                                <i class="fa-solid fa-scale-balanced"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-saudi-green">إلمام بالأنظمة</h4>
+                                <p class="text-sm text-slate-600 mt-1">معرفة دقيقة بجميع التحديثات واللوائح في المنصات الحكومية السعودية.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 text-xl">
+                                <i class="fa-solid fa-comments"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-saudi-green">خدمة عملاء متميزة</h4>
+                                <p class="text-sm text-slate-600 mt-1">رد سريع على استفساراتكم وإطلاعكم على حالة المعاملة خطوة بخطوة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم خطوات العمل -->
+    <section id="steps" class="py-16 bg-saudi-light/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-black text-saudi-green">كيف ننجز معاملتك بكل سهولة؟</h2>
+                <p class="text-slate-600 mt-2">أربع خطوات بسيطة تفصلك عن إنهاء معاملتك سواء بزيارة مكتبنا في خميس مشيط - البلد أو عن بُعد</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-emerald-100 text-center relative">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-saudi-green text-amber-300 font-black text-xl flex items-center justify-center mb-4">1</div>
+                    <h3 class="font-bold text-lg text-saudi-green mb-2">تواصل معنا</h3>
+                    <p class="text-sm text-slate-600">انتقل مباشرة إلى واتساب خدمة العملاء أو اتصل بنا وحدد الخدمة المطلوبة.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-emerald-100 text-center relative">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-saudi-green text-amber-300 font-black text-xl flex items-center justify-center mb-4">2</div>
+                    <h3 class="font-bold text-lg text-saudi-green mb-2">تحديد المتطلبات</h3>
+                    <p class="text-sm text-slate-600">نوضح لك المستندات والشروط النظامية والرسوم الحكومية إن وجدت.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-emerald-100 text-center relative">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-saudi-green text-amber-300 font-black text-xl flex items-center justify-center mb-4">3</div>
+                    <h3 class="font-bold text-lg text-saudi-green mb-2">التنفيذ والمتابعة</h3>
+                    <p class="text-sm text-slate-600">نباشر رفع الطلب ومتابعته في المنصة المختصة بأعلى سرعة ودقة.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-emerald-100 text-center relative">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-saudi-emerald text-white font-black text-xl flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-saudi-green mb-2">استلام الإنجاز</h3>
+                    <p class="text-sm text-slate-600">نرسل لك المستندات والرخص الصادرة جاهزة بصيغة PDF عبر الواتساب.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم خدمة العملاء والتواصل السريع -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-saudi-green to-[#033629] rounded-3xl shadow-2xl overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    
+                    <!-- معلومات الاتصال المباشر -->
+                    <div class="lg:col-span-5 p-8 sm:p-12 text-white flex flex-col justify-between bg-black/10">
+                        <div class="space-y-6">
+                            <span class="inline-block px-4 py-1.5 rounded-full bg-amber-400/20 text-amber-300 font-bold text-sm">
+                                تواصل معنا الآن
+                            </span>
+                            <h2 class="text-3xl sm:text-4xl font-black leading-tight">
+                                قسم خدمة العملاء وتخليص المعاملات
+                            </h2>
+                            <p class="text-emerald-100 leading-relaxed">
+                                فريقنا جاهز للرد على جميع استفساراتكم واستقبال طلباتكم بإشراف مباشر من الأستاذ <strong>محمد غيلان المشولي</strong>.
+                            </p>
+
+                            <div class="space-y-4 pt-2">
+                                <!-- بطاقة العنوان -->
+                                <div class="p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                                    <div class="text-xs text-amber-300 font-bold mb-1">موقع المكتب</div>
+                                    <div class="flex items-center gap-2.5 text-base font-bold text-white">
+                                        <i class="fa-solid fa-location-dot text-amber-400 text-lg"></i>
+                                        <span>المملكة العربية السعودية - خميس مشيط - البلد</span>
+                                    </div>
+                                </div>
+
+                                <!-- بطاقة رقم الجوال -->
+                                <div class="p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                                    <div class="text-xs text-amber-300 font-bold mb-1">رقم خدمة العملاء (اتصال وواتساب)</div>
+                                    <div class="flex items-center justify-between">
+                                        <a href="tel:+966557208967" dir="ltr" class="text-2xl font-black text-white hover:text-amber-300 transition-colors">
+                                            +966 55 720 8967
+                                        </a>
+                                        <button type="button" onclick="copyPhoneNumber()" class="px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-bold flex items-center gap-1.5 transition-colors" title="نسخ الرقم">
+                                            <i class="fa-regular fa-copy"></i>
+                                            <span id="copy-text">نسخ</span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- أزرار سريعة -->
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                                    <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold shadow-lg transition-all">
+                                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                                        <span>واتساب مباشر</span>
+                                    </a>
+                                    <a href="tel:+966557208967" class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold shadow-lg transition-all">
+                                        <i class="fa-solid fa-phone-volume"></i>
+                                        <span>اتصل بنا الآن</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-8 mt-8 border-t border-white/10 text-sm text-emerald-200 flex items-center gap-3">
+                            <i class="fa-solid fa-clock text-amber-400 text-lg"></i>
+                            <span>نستقبل طلباتكم يومياً حضورياً في خميس مشيط أو عبر الواتساب</span>
+                        </div>
+                    </div>
+
+                    <!-- نموذج إرسال طلب خدمة (اختيار من القائمة أو كتابة يدوية حرة) -->
+                    <div class="lg:col-span-7 p-8 sm:p-12 bg-white">
+                        <h3 class="text-2xl font-extrabold text-saudi-green mb-2">اكتب أو اختر خدمتك وأرسلها للواتساب مباشرة</h3>
+                        <p class="text-slate-600 text-sm mb-6">يمكنك اختيار الخدمة من القائمة الجاهزة أو كتابة أي خدمة تريدها يدوياً، وسيتم نقلك فوراً إلى واتساب خدمة العملاء برسالة جاهزة.</p>
+
+                        <form id="whatsapp-order-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="client-name" class="block text-sm font-bold text-slate-700 mb-1.5">الاسم الكريم *</label>
+                                    <input type="text" id="client-name" required placeholder="أدخل اسمك أو اسم المنشأة" 
+                                           class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-saudi-emerald">
+                                </div>
+                                <div>
+                                    <label for="client-phone" class="block text-sm font-bold text-slate-700 mb-1.5">رقم الجوال للتواصل *</label>
+                                    <input type="tel" id="client-phone" required placeholder="05XXXXXXXX" dir="ltr"
+                                           class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-saudi-emerald text-right">
+                                </div>
+                            </div>
+
+                            <!-- اختيار سريع من القائمة + كتابة يدوية حرة -->
+                            <div class="space-y-3 bg-slate-50 p-4 rounded-2xl border border-slate-200/80">
+                                <div>
+                                    <label for="service-preset" class="block text-sm font-bold text-slate-700 mb-1.5">
+                                        اختر خدمة جاهزة (اختياري) أو اكتبها يدوياً بالأسفل:
+                                    </label>
+                                    <select id="service-preset" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-saudi-emerald font-medium text-slate-700">
+                                        <option value="">-- اختر من القائمة السريعة أو اكتب يدوياً أدناه --</option>
+                                        <option value="خدمات وزارة التجارة (سجلات تجارية / عقود)">خدمات وزارة التجارة (سجلات تجارية / عقود)</option>
+                                        <option value="خدمات منصة قوى والموارد البشرية">خدمات منصة قوى والموارد البشرية</option>
+                                        <option value="خدمات مقيم وأبشر أعمال (إقامات / تأشيرات)">خدمات مقيم وأبشر أعمال (إقامات / تأشيرات)</option>
+                                        <option value="خدمات منصة بلدي (رخص بلدية / امتثال)">خدمات منصة بلدي (رخص بلدية / امتثال)</option>
+                                        <option value="الزكاة والضريبة / التأمينات / مدد">الزكاة والضريبة / التأمينات / مدد</option>
+                                        <option value="التعقيب العام وتخليص المعاملات">التعقيب العام وتخليص المعاملات</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="service-custom-input" class="block text-sm font-bold text-saudi-green mb-1.5">
+                                        اسم الخدمة المطلوبة (كتابة يدوية حرة أو تعديل) *
+                                    </label>
+                                    <input type="text" id="service-custom-input" required placeholder="اكتب اسم الخدمة التي تريدها هنا مباشرة..." 
+                                           class="w-full px-4 py-3 rounded-xl bg-white border-2 border-saudi-emerald/40 focus:outline-none focus:ring-2 focus:ring-saudi-emerald font-semibold text-slate-800">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="service-details" class="block text-sm font-bold text-slate-700 mb-1.5">تفاصيل إضافية عن المعاملة (اختياري)</label>
+                                <textarea id="service-details" rows="3" placeholder="اكتب أي تفاصيل أو ملاحظات إضافية تود إرسالها..." 
+                                          class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-saudi-emerald"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-lg shadow-lg shadow-emerald-900/15 flex items-center justify-center gap-3 transition-all">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                                <span>إرسال والانتقال للواتساب مباشرة</span>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-slate-900 text-slate-300 pt-14 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
+                
+                <!-- نبذة عن المكتب -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-saudi-emerald flex items-center justify-center text-amber-300">
+                            <i class="fa-solid fa-landmark text-xl"></i>
+                        </div>
+                        <div>
+                            <span class="block text-lg font-extrabold text-white">مكتب رائد الخدمات</span>
+                            <span class="block text-xs text-amber-400">بإدارة: محمد غيلان المشولي</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        مكتب متخصص في تقديم الخدمات الإلكترونية وتخليص المعاملات الحكومية والتجارية في المملكة العربية السعودية - خميس مشيط - البلد بكفاءة وموثوقية عالية.
+                    </p>
+                </div>
+
+                <!-- روابط سريعة -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-amber-400 transition-colors">الرئيسية</a></li>
+                        <li><a href="#services" class="hover:text-amber-400 transition-colors">الخدمات الإلكترونية</a></li>
+                        <li><a href="#about" class="hover:text-amber-400 transition-colors">عن المكتب والإدارة</a></li>
+                        <li><a href="#steps" class="hover:text-amber-400 transition-colors">خطوات إنجاز المعاملة</a></li>
+                        <li><a href="#contact" class="hover:text-amber-400 transition-colors">تواصل مع خدمة العملاء</a></li>
+                    </ul>
+                </div>
+
+                <!-- بيانات التواصل -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">بيانات المكتب وخدمة العملاء</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-user-tie text-amber-400"></i>
+                            <span>المسؤول: محمد غيلان المشولي</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <a href="tel:+966557208967" dir="ltr" class="hover:text-white font-bold">+966 55 720 8967</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+                            <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="hover:text-white">مراسلة فورية عبر واتساب</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-location-dot text-amber-400"></i>
+                            <span>المملكة العربية السعودية - خميس مشيط - البلد</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-6 text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-2">
+                <p>© جميع الحقوق محفوظة لـ <strong class="text-slate-300">مكتب رائد الخدمات - محمد غيلان المشولي</strong></p>
+                <p>المملكة العربية السعودية - خميس مشيط - البلد</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- أزرار عائمة للانتقال الفوري للواتساب والاتصال -->
+    <div class="fixed bottom-5 left-5 z-50 flex flex-col sm:flex-row items-start sm:items-center gap-2.5">
+        <a href="tel:+966557208967" 
+           aria-label="اتصال مباشر بخدمة العملاء"
+           class="flex items-center gap-2 bg-saudi-green hover:bg-saudi-emerald text-white px-4 py-3.5 rounded-full shadow-2xl border border-emerald-700/40 transition-transform hover:scale-105">
+            <i class="fa-solid fa-phone-volume text-lg text-amber-300"></i>
+            <span class="font-bold text-sm hidden sm:inline">اتصال مباشر</span>
+        </a>
+        <a href="https://wa.me/966557208967?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%B1%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%20%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A9" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="تواصل معنا عبر واتساب مباشرة"
+           class="flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-5 py-3.5 rounded-full shadow-2xl shadow-emerald-950/30 transition-transform hover:scale-105">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+            <span class="font-bold text-sm">واتساب مباشر</span>
+        </a>
+    </div>
+
+    <!-- إشعار نسخ الرقم (Toast Notification) -->
+    <div id="toast-msg" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white px-6 py-3 rounded-2xl shadow-xl text-sm font-bold hidden items-center gap-2">
+        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+        <span>تم نسخ رقم خدمة العملاء بنجاح!</span>
+    </div>
+
+    <!-- الأكواد التفاعلية JavaScript -->
+    <script>
+        // 1. التحكم في قائمة الجوال
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. البحث وتصفية الخدمات
+        const searchInput = document.getElementById('service-search');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const serviceCards = document.querySelectorAll('.service-card');
+        const noResultsMsg = document.getElementById('no-results');
+
+        let currentFilter = 'all';
+
+        function filterServices() {
+            const query = searchInput.value.trim().toLowerCase();
+            let visibleCount = 0;
+
+            serviceCards.forEach(card => {
+                const categories = card.getAttribute('data-category');
+                const textContent = card.textContent.toLowerCase();
+
+                const matchesCategory = currentFilter === 'all' || categories.includes(currentFilter);
+                const matchesSearch = textContent.includes(query);
+
+                if (matchesCategory && matchesSearch) {
+                    card.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            if (visibleCount === 0) {
+                noResultsMsg.classList.remove('hidden');
+            } else {
+                noResultsMsg.classList.add('hidden');
+            }
+        }
+
+        searchInput.addEventListener('input', filterServices);
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-saudi-green', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-slate-600');
+                });
+                btn.classList.remove('bg-white', 'text-slate-600');
+                btn.classList.add('bg-saudi-green', 'text-white', 'shadow-sm');
+
+                currentFilter = btn.getAttribute('data-filter');
+                filterServices();
+            });
+        });
+
+        // 3. الربط بين القائمة الجاهزة وخانة الكتابة اليدوية للخدمة
+        const servicePreset = document.getElementById('service-preset');
+        const serviceCustomInput = document.getElementById('service-custom-input');
+
+        servicePreset.addEventListener('change', function() {
+            if (this.value) {
+                serviceCustomInput.value = this.value;
+                serviceCustomInput.focus();
+            }
+        });
+
+        // دالة تعبئة الخدمة في النموذج عند الضغط من البطاقات
+        function selectServiceForForm(serviceName) {
+            servicePreset.value = serviceName;
+            serviceCustomInput.value = serviceName;
+            const contactSection = document.getElementById('contact');
+            contactSection.scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                document.getElementById('client-name').focus();
+            }, 500);
+        }
+
+        // 4. إرسال نموذج طلب الخدمة والانتقال المباشر إلى واتساب
+        const orderForm = document.getElementById('whatsapp-order-form');
+        orderForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('client-name').value.trim();
+            const phone = document.getElementById('client-phone').value.trim();
+            const service = serviceCustomInput.value.trim();
+            const details = document.getElementById('service-details').value.trim();
+
+            let message = `السلام عليكم ورحمة الله وبركاته،\n`;
+            message += `*طلب خدمة جديد - مكتب رائد الخدمات*\n`;
+            message += `📍 الفرع: خميس مشيط - البلد\n`;
+            message += `--------------------------\n`;
+            message += `👤 *الاسم:* ${name}\n`;
+            message += `📱 *رقم الجوال:* ${phone}\n`;
+            message += `📋 *الخدمة المطلوبة:* ${service}\n`;
+            if (details) {
+                message += `📝 *التفاصيل:* ${details}\n`;
+            }
+            message += `--------------------------\n`;
+            message += `أرجو إفادتي بالمتطلبات والبدء في الإجراءات.`;
+
+            const whatsappUrl = `https://wa.me/966557208967?text=${encodeURIComponent(message)}`;
+            window.location.href = whatsappUrl;
+        });
+
+        // 5. نسخ رقم خدمة العملاء
+        function copyPhoneNumber() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '+966557208967';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const toast = document.getElementById('toast-msg');
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
